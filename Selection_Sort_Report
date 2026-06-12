@@ -1,0 +1,75 @@
+Week 8 – Selection Sort Assignment Report
+
+Introduction
+
+The purpose of this assignment was to implement the Selection Sort algorithm, test it with different input arrays, and analyze its performance and characteristics. Selection Sort is a simple comparison-based sorting algorithm that repeatedly finds the smallest element in the unsorted portion of a list and places it in its correct position.
+
+Code Implementation
+
+The Selection Sort algorithm was implemented in Python. The algorithm works by dividing the list into a sorted and an unsorted section. During each iteration, the smallest value in the unsorted section is found and swapped with the first unsorted position. This process continues until the entire list is sorted in ascending order.
+
+Test Cases and Results
+
+Test Case 1: Random Array
+
+Input: [64, 25, 12, 22, 11]
+
+Output: [11, 12, 22, 25, 64]
+
+Result: Passed
+
+Test Case 2: Already Sorted Array
+
+Input: [1, 2, 3, 4, 5]
+
+Output: [1, 2, 3, 4, 5]
+
+Result: Passed
+
+Test Case 3: Descending Order Array
+
+Input: [5, 4, 3, 2, 1]
+
+Output: [1, 2, 3, 4, 5]
+
+Result: Passed
+
+Test Case 4: All Elements the Same
+
+Input: [7, 7, 7, 7, 7]
+
+Output: [7, 7, 7, 7, 7]
+
+Result: Passed
+
+Test Case 5: Empty Array
+
+Input: []
+
+Output: []
+
+Result: Passed
+
+Test Case 6: Single Element Array
+
+Input: [10]
+
+Output: [10]
+
+Result: Passed
+
+Time Complexity Analysis
+
+Selection Sort uses two nested loops. The outer loop moves through each position in the array, while the inner loop searches for the smallest element in the remaining unsorted portion. Because every element is compared with the remaining elements, the total number of comparisons grows proportionally to n². Therefore, the time complexity of Selection Sort is O(n²) in the best, average, and worst cases.
+
+Space Complexity Analysis
+
+Selection Sort requires only a few additional variables to keep track of positions and perform swaps. No extra arrays or data structures are created during the sorting process. Because of this, the space complexity is O(1), making Selection Sort an in-place sorting algorithm.
+
+Stability Analysis
+
+Selection Sort is generally considered an unstable sorting algorithm. During the swapping process, equal elements may change their original order. This means that if two values are equal, their relative positions in the original list may not be preserved after sorting.
+
+Conclusion
+
+The Selection Sort algorithm was successfully implemented and tested using multiple input scenarios. All test cases produced the expected results. The algorithm has a time complexity of O(n²) and a space complexity of O(1). While Selection Sort is easy to understand and implement, it is not efficient for large datasets and is generally considered unstable. This assignment provided practical experience with algorithm implementation, testing, and performance analysis.
